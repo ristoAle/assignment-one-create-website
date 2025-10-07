@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/general.css"/>
+    <link rel="stylesheet" href="./styles/typography.css"/>
+    <link rel="stylesheet" href="./styles/contact.css"/>
+    <title>Create Website</title>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a class="logo" href="index.html">AeraLux</a>
+            <input type="checkbox" id="sidebar-active">
+            <label for="sidebar-active" class="open-sidebar-button">
+               <img src="./images/icon-hamburger-white.png" alt="hamburger-menu-icon">
+            </label>
+            <label id="overlay" for="sidebar-active"></label>
+            <div class="links-container">
+                <label for="sidebar-active" class="close-sidebar-button">
+                    <img src="./images/icon-x-small-white.png" alt="icon-x-white">
+                </label>
+                <a class="home-link" href="index.html">Home</a>
+                <a class="about-link" href="about.html">About</a>
+                <a class="contact-link" href="contact.html" aria-current="page">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main class="main">
+        <div class="contact-text-wrapper">
+            <h1>Contact</h1>
+            <p>Reach out to us for personalized support. <br>
+                We will respond promptly to ensure your travel experience is seamless and safe.</p>
+        </div>
+        <form action="mailto: someone@gmail.com" method="POST" enctype="text/plain" class="user-information">
+            <fieldset>
+                <div class="user-input">
+                    <div class="required">
+                        <input class="required" type="text" name="first-name" id="first-name" placeholder="Enter your first name" required />
+                    </div>
+                </div>
+                <div class="user-input">
+                    <div class="required">
+                        <input class="required" type="text" name="last-name" id="last-name" placeholder="Enter your family name" required/>
+                    </div>
+                </div>
+                <div class="choose-country">
+                    <label for="country">Country</label>
+                    <select name="country" id="country">
+                        <option disabled>Choose a country</option>
+                        <option value="Sweden">Sweden</option>
+                        <option value="North Macedonia">North Macedonia</option>
+                        <option value="Spain">Spain</option>
+                    </select>
+                </div>
+            </fieldset>
+            <fieldset>
+                <div class="user-input">
+                    <textarea class="required" name="description" id="description" placeholder="Your message" required></textarea>
+                </div>
+                <button class="submit">Submit</button>
+            </fieldset>
+        </form>
+    </main>
+    <footer class="footer">&copy;Aleksandra 2025</footer>
+</body>
+</html>

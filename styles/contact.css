@@ -1,0 +1,181 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background-image: url('../images/background.png');
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+
+form {
+  width: 100%;
+  max-width: 480px;    
+  margin: 0 auto;
+}
+
+fieldset {
+  border: none;
+  padding: 12px;
+  margin: 6px;
+}
+
+.choose-country {
+  margin-top: 16px;
+}
+
+#first-name,
+#last-name {
+  background-color: transparent;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  width: 100%;
+}
+
+.user-information {
+  background-color: var(--accent-color);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+}
+
+.user-input {
+  margin-bottom: 8px;
+}
+
+.required {
+  display: inline-block;
+}
+
+.required::after {
+  content: '*';
+  color: red;
+  display: inline-block;
+  margin-left: 2px;
+}
+
+textarea {
+  display: block;
+  width: 100%;          
+  min-height: 120px;
+}
+
+.submit {
+  background-color: transparent;
+  border: 1px solid var(--color-2);
+  border-radius: 10px;
+  color: black;
+  cursor: pointer;
+  padding: 12px 16px;
+  width: 100%;          
+}
+
+.submit:hover {
+  background-color: var(--color-2);
+  border: 1px solid var(--color-2);
+}
+
+h1 {
+  color: var(--text-color);
+  font-weight: 200;
+}
+
+p {
+  color: var(--text-color);
+  font-weight: 200;
+}
+
+@media (min-width: 650px) {
+  .main {
+    align-items: center; 
+    background-image: url('../images/background.png');
+    background-size: cover;     
+    background-position: center; 
+    background-repeat: no-repeat;
+    flex-direction: row;
+  }
+
+  form {
+    height: fit-content;
+    justify-content: center;
+    max-width: 640px;   
+  }
+
+  fieldset {
+    padding: 16px;
+    margin: 6px;
+  }
+
+  .choose-country {
+    margin-top: 30px;
+  }
+
+  .user-information {
+    flex-direction: row; 
+    gap: 16px;
+  }
+
+  textarea {
+    width: 80%;
+    min-height: 100px;
+  }
+
+  .required {
+  display: inline-block;
+}
+
+  .required::after {
+  content: '*';
+  color: red;
+  display: inline-block;
+  margin-left: 2px;
+  }
+
+  textarea {
+  display: block;
+  width: 100%;          
+  min-height: 120px;
+  }
+
+  .submit {
+    background-color: transparent;
+    border: 1px solid black;
+    width: auto;         
+    align-self: flex-start;
+  }
+
+  .submit:hover {
+  background-color: var(--color-1);
+  border: 1px solid var(--color-1);
+  color: white;
+  }
+
+  .contact-text-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  h1 {
+  color: var(--text-color);
+  font-weight: 200;
+}
+
+  p {
+  color: var(--text-color);
+  font-weight: 200;
+  margin-bottom: 132px;
+}
+
+.footer {
+  align-content: center;
+  background-color: var(--color-1);
+  color: var(--text-color);
+  grid-area: footer;
+  text-align: center;
+}
+  
+}

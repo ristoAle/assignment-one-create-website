@@ -1,0 +1,57 @@
+body {
+  background-image: url('../images/global\ grey\ mobile.png');
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+
+.main {
+  display: flex;
+  align-items: start;
+  justify-content: flex-start;
+}
+
+.hero-text-wrapper {
+  display: flex;
+  padding-left: 32px;
+  margin-top: 64px;
+}
+
+h1, p {
+  color: var(--text-color);
+  font-weight: 200;
+}
+
+h1 {
+  text-transform: uppercase;
+}
+
+@media (min-width: 650px) {
+  body {
+    background-image: url('../images/Challenger\ grey.png');
+    background-size: cover;     
+    background-position: center; 
+    background-repeat: no-repeat;
+  }
+
+  .main {
+    display: flex;
+    align-items: flex-start;
+}
+
+  .hero-text-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: start;
+  }
+
+  h1, p {
+    color: var(--text-color);
+    font-weight: 200;
+  }
+
+  h1 {
+    text-transform: uppercase;
+  }
+}

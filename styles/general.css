@@ -1,0 +1,161 @@
+:root {
+  --color-1: #313638;
+  --color-2: #e8e9eb;
+  --text-color: white;
+  --accent-color: #e4b363;
+}
+
+* { 
+  box-sizing: border-box; 
+}
+
+html { 
+  font-family: 'Roboto', sans-serif; 
+}
+
+body {
+  display: grid;
+  grid-template-columns: 1fr;       
+  grid-template-rows: 70px 1fr 70px;
+  grid-template-areas:
+  "header"
+  "main"
+  "footer";
+  min-height: 100vh;
+  margin: 0;
+}
+
+.header {
+  align-content: center;
+  background-color: var(--color-1);
+  grid-area: header;
+}
+
+.main  {
+  grid-area: main;    
+}
+
+
+.nav {
+  align-items: center;
+  background-color: var(--color-1);
+  display: flex;
+  justify-content: flex-end;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.links-container {
+  align-items: flex-start;
+  box-shadow: -5px 0 5px rgb(0 0 0 / 25%);
+  background-color: var(--color-1);
+  display: flex;
+  flex-direction: column; 
+  height: 100%;                
+  position: fixed;
+  right: -100%;
+  top: 0;
+  transition: right 0.75s ease-out;
+  width: 300px; 
+  z-index: 10;
+}
+
+a {
+  align-items: center;
+  box-sizing: border-box;
+  color: var(--text-color);
+  cursor: pointer;
+  display: flex;
+  height: auto;
+  justify-content: flex-start;
+  padding: 20px 30px;
+  text-decoration: none;
+  width: 100%;
+}
+
+a:hover { 
+  color:  var(--accent-color); 
+}
+
+.hero-text-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: left;
+  align-items: center;
+}
+
+.logo { 
+  margin-right: auto; 
+}
+
+#sidebar-active { 
+  display: none; 
+}
+
+.open-sidebar-button,
+.close-sidebar-button {
+  display: block;    
+  padding: 20px;
+}
+
+#sidebar-active:checked ~ .links-container { 
+  right: 0; 
+}
+#sidebar-active:checked ~ #overlay {
+  inset: 0;
+  position: fixed;
+  z-index: 9;
+}
+
+.footer {
+  align-content: center;
+  background-color: var(--color-1);
+  color: var(--text-color);
+  grid-area: footer;
+  text-align: center;
+}
+
+p {
+  margin: 0;
+}
+
+@media (min-width: 650px) {
+  body {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+    "header header"
+    "main   main"
+    "footer footer";
+  }
+
+  .links-container {
+    display: flex;
+    align-items: center;
+    box-shadow: none;
+    flex-direction: row;
+    height: 100%;
+    position: static;
+    right: auto;
+    width: auto;
+  }
+
+  nav a {
+    height: 100%;
+    justify-content: center;
+    padding: 0 20px;
+    width: auto;
+  }
+
+  nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+  .open-sidebar-button,
+  .close-sidebar-button {
+    display: none;           
+  }
+}

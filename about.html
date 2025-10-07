@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/general.css"/>
+    <link rel="stylesheet" href="./styles/typography.css"/>
+    <link rel="stylesheet" href="./styles/about.css"/>
+    <title>Create Website</title>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a class="logo" href="index.html">AeraLux</a>
+            <input type="checkbox" id="sidebar-active">
+            <label for="sidebar-active" class="open-sidebar-button">
+               <img src="./images/icon-hamburger-white.png" alt="hamburger-menu-icon">
+            </label>
+
+            <label id="overlay" for="sidebar-active"></label>
+            <div class="links-container">
+                <label for="sidebar-active" class="close-sidebar-button">
+                    <img src="./images/icon-x-small-white.png" alt="icon-x-white">
+                </label>
+                <a class="home-link" href="index.html">Home</a>
+                <a class="about-link" href="about.html" aria-current="page">About</a>
+                <a class="contact-link" href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main class="main">
+        <div class="about-text-wrapper">
+            <h1>About page</h1>
+            <div class="about-text">
+                <p>AeraLux is where luxury meets performance in private aviation.<br>
+                    Our modern fleet of Bombardier Challenger jets delivers long-range comfort, 
+                    cutting-edge technology, and a smooth, quiet ride — so you can travel farther, 
+                    faster, and on your terms.</p>
+                <p>Every flight is tailored to you — from flexible scheduling and discreet service <br>
+                    to elegant cabins designed for both productivity and relaxation. 
+                    With AeraLux, you gain the freedom to fly when and where you need, 
+                    with unmatched comfort, privacy, and safety.</p>   
+            </div> 
+        </div>
+        <div class="jet-list">
+            <div class="jet">
+                <img src="./images/Challenger 650.png" alt="private jet" height="120px">
+                <h3 class="jet-name">Challenger 650</h3>
+                <h4 class="jet-registration">D-AAJ</h4>
+            </div>
+            <div class="jet">
+                <img src="./images/Challenger 604.png" alt="private jet" height="120px">
+                <h3 class="jet-name">Challenger 604</h3>
+                <h4 class="jet-registration">D-AAK</h4>
+            </div>
+            <div class="jet">
+                <img src="./images/Challenger 604.png" alt="private jet" height="120px">
+                <h3 class="jet-name">Challenger 604</h3>
+                <h4 class="jet-registration">D-AAL</h4>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">&copy; Aleksandra 2025</footer>
+</body>
+</html>
